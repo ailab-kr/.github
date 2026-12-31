@@ -17,15 +17,12 @@
 
 We work with one or two 16 GB consumer GPUs, data that stays on the machine, and results that can be reproduced. Four projects form a single loop: train a model, run it, test it independently, and record what happened, including what failed.
 
-```mermaid
-flowchart LR
-    O([Open model]) --> G[Magma<br/>train]
-    G --> H[Hexa<br/>run]
-    H --> W[WISDOM<br/>verify]
-    W -- passes --> U([Real work])
-    W -- every result --> M[Memo<br/>record]
-    M -- next hypothesis --> G
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ailab-kr/.github/main/profile/assets/loop-en-dark.svg">
+    <img src="https://raw.githubusercontent.com/ailab-kr/.github/main/profile/assets/loop-en-light.svg" alt="An open model is trained by Magma, run by Hexa and verified by WISDOM. What passes goes to real work. Every result is recorded in Memo, which feeds the next hypothesis back to Magma." width="100%">
+  </picture>
+</p>
 
 ## Core projects
 

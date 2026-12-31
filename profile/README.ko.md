@@ -17,15 +17,12 @@
 
 16 GB 소비자용 GPU 한두 장, PC 밖으로 나가지 않는 데이터, 다시 재현할 수 있는 결과를 조건으로 연구합니다. 네 프로젝트가 하나의 순환을 이룹니다. 모델을 학습시키고, 실행하고, 독립적으로 시험하고, 실패까지 포함해 기록합니다.
 
-```mermaid
-flowchart LR
-    O([공개 모델]) --> G[Magma<br/>학습]
-    G --> H[Hexa<br/>실행]
-    H --> W[WISDOM<br/>검증]
-    W -- 통과 --> U([실제 업무])
-    W -- 모든 결과 --> M[Memo<br/>기록]
-    M -- 다음 가설 --> G
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ailab-kr/.github/main/profile/assets/loop-ko-dark.svg">
+    <img src="https://raw.githubusercontent.com/ailab-kr/.github/main/profile/assets/loop-ko-light.svg" alt="공개 모델을 Magma가 학습시키고 Hexa가 실행하고 WISDOM이 검증합니다. 통과한 것은 실제 업무에 쓰고, 모든 결과는 Memo에 기록되어 다음 가설로 Magma에 돌아갑니다." width="100%">
+  </picture>
+</p>
 
 ## 핵심 프로젝트
 
