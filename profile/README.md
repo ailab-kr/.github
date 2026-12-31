@@ -67,7 +67,7 @@ Merged work by team member [@unamedkr](https://github.com/unamedkr):
 |---|---|---|
 | [**Scanning**](https://github.com/ailab-kr/scanning) | Teaches a model where information lives, so it can fetch the source and cite it | Research preview |
 | [**OpenGPU**](https://github.com/ailab-kr/opengpu) | Runs unmodified CUDA C++ source on other chips and measures how well it works | Research |
-| [**WebRobot**](https://github.com/ailab-kr/webrobot) | Runs Linux, Python and LeRobot in a browser tab to control a robot arm, with nothing to install · [try it](https://ailab-kr.github.io/webrobot/) | Prototype, checked on a simulated arm |
+| [**R2D2OS**](https://github.com/ailab-kr/r2d2os) | Runs Linux, Python and LeRobot in a browser tab to control a robot arm, with nothing to install · [try it](https://ailab-kr.github.io/r2d2os/) | Prototype, [moves a real arm](https://github.com/ailab-kr/r2d2os#on-a-real-arm) |
 | [**aiboot**](https://github.com/ailab-kr/aiboot) | Boots a PC from a USB stick straight into one local LLM server | Research, tested in virtual machines |
 | **ZERO H** [RED](https://github.com/ailab-kr/zeroh-red) · [BLUE](https://github.com/ailab-kr/zeroh-blue) | Evaluates and defends AI agents | Pre-release |
 
