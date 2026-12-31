@@ -81,4 +81,6 @@ In 2027 we plan to build compact models for these domains, measure what each mod
 
 We work closely with **QuantumAI Inc.** ((주)퀀텀아이), a separate company that builds the QuantumAI desktop app. QuantumAI Inc. uses Hexa and WISDOM in the app and brings problems from real work back to the lab.
 
+**[H3Lab](https://h3lab.kr/)** supports our research with AI PCs. H3Lab offers AI PCs, local AI integration and services that bring AI into everyday business work.
+
 **Core training recipes and full experiment logs are maintained in private repositories and shared exclusively with consortium and enterprise partners under a separate agreement.** To start a conversation, open an issue in the project you are interested in.
