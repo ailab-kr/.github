@@ -63,9 +63,13 @@
 
 ## 함께 공개한 연구
 
-- [**Scanning**](https://github.com/ailab-kr/scanning) · 정보가 있는 곳을 모델에 가르쳐 원문을 찾아 인용하게 합니다.
-- [**OpenGPU**](https://github.com/ailab-kr/opengpu) · CUDA C++ 코드를 고치지 않고 다른 칩에서 실행하고, 얼마나 잘 되는지 측정합니다.
-- **ZERO H** [RED](https://github.com/ailab-kr/zeroh-red) · [BLUE](https://github.com/ailab-kr/zeroh-blue) · AI 에이전트의 보안을 평가하고 방어합니다 (시험판).
+| 프로젝트 | 하는 일 | 상태 |
+|---|---|---|
+| [**Scanning**](https://github.com/ailab-kr/scanning/blob/main/README.ko.md) | 정보가 있는 곳을 모델에 가르쳐 원문을 찾아 인용하게 합니다 | 연구 공개판 |
+| [**OpenGPU**](https://github.com/ailab-kr/opengpu) | CUDA C++ 코드를 고치지 않고 다른 칩에서 실행하고, 얼마나 잘 되는지 측정합니다 | 연구 |
+| [**WebRobot**](https://github.com/ailab-kr/webrobot/blob/main/README.ko.md) | 설치 없이 브라우저 탭에서 Linux, Python, LeRobot을 실행해 로봇팔을 움직입니다 · [체험하기](https://ailab-kr.github.io/webrobot/) | 시제품, 가상 로봇팔로 확인 |
+| [**aiboot**](https://github.com/ailab-kr/aiboot/blob/main/README.ko.md) | USB로 PC를 켜면 바로 로컬 LLM 서버가 됩니다 | 연구, 가상 머신에서 시험 |
+| **ZERO H** [RED](https://github.com/ailab-kr/zeroh-red) · [BLUE](https://github.com/ailab-kr/zeroh-blue) | AI 에이전트의 보안을 평가하고 방어합니다 | 시험판 |
 
 ## 적용 분야와 2027 로드맵
 

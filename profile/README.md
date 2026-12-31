@@ -63,9 +63,13 @@ Merged work by team member [@unamedkr](https://github.com/unamedkr):
 
 ## More open research
 
-- [**Scanning**](https://github.com/ailab-kr/scanning) teaches a model where information lives, so it can fetch the source and cite it.
-- [**OpenGPU**](https://github.com/ailab-kr/opengpu) runs unmodified CUDA C++ source on other chips and measures how well it works.
-- **ZERO H** [RED](https://github.com/ailab-kr/zeroh-red) and [BLUE](https://github.com/ailab-kr/zeroh-blue) evaluate and defend AI agents (pre-release).
+| Project | What it does | Status |
+|---|---|---|
+| [**Scanning**](https://github.com/ailab-kr/scanning) | Teaches a model where information lives, so it can fetch the source and cite it | Research preview |
+| [**OpenGPU**](https://github.com/ailab-kr/opengpu) | Runs unmodified CUDA C++ source on other chips and measures how well it works | Research |
+| [**WebRobot**](https://github.com/ailab-kr/webrobot) | Runs Linux, Python and LeRobot in a browser tab to control a robot arm, with nothing to install · [try it](https://ailab-kr.github.io/webrobot/) | Prototype, checked on a simulated arm |
+| [**aiboot**](https://github.com/ailab-kr/aiboot) | Boots a PC from a USB stick straight into one local LLM server | Research, tested in virtual machines |
+| **ZERO H** [RED](https://github.com/ailab-kr/zeroh-red) · [BLUE](https://github.com/ailab-kr/zeroh-blue) | Evaluates and defends AI agents | Pre-release |
 
 ## Applied domains and 2027 roadmap
 
